@@ -5,15 +5,14 @@
 
 <br />
 
----
-
 ```
-Hello👋, I am a developer codej625.🙂
+Hello 👋, I'm a developer named codej625 🙂
 
-(625 stands for my birthday, June 25th🎂🎉)
+(625 comes from my birthday, June 25th 🎂🎉)
 ```
 
-
+<br />
+<br />
 <br />
 <br />
 
