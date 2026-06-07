@@ -44,9 +44,9 @@ Front-end
 `Tool`
 
 ```
-VSC / IntelliJ / Postman / PuTTY / Cursor
+VSC / Cursor / IntelliJ / Postman / PuTTY
 
-FileZilla / Git / Apache JMeter
+FileZilla / Git / Apache JMeter / DBeaver / iTerm
 ```
 
 <br />
