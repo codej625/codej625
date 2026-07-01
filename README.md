@@ -21,7 +21,7 @@ Hello 👋, I'm a developer named codej625 🙂
 ```
 Java / Javascript (Typescript)
 
-Python / PHP(Legacy version 5.x)
+Python / PHP (Legacy version 5.x)
 ```
 
 <br />
@@ -54,9 +54,9 @@ FileZilla / Git / Apache JMeter / DBeaver / iTerm
 `Web Publishing`
 
 ```
-HTML5 / CSS3 / JSP(JavaServer Pages)
+HTML5 / CSS3 / JSP (JavaServer Pages)
 
-Thymeleaf(Java Template Engine) / Smarty(PHP Template Engine)
+Thymeleaf(Java Template Engine) / Smarty (PHP Template Engine)
 ```
 
 <br />
@@ -66,7 +66,7 @@ Thymeleaf(Java Template Engine) / Smarty(PHP Template Engine)
 
 ```
 
-MacOS / Windows / Linux(Ubuntu)
+MacOS / Windows / Linux (Ubuntu)
 
 ```
 
@@ -77,7 +77,7 @@ MacOS / Windows / Linux(Ubuntu)
 
 ```
 
-Oracle / MySQL(AWS RDB) / PostgreSQL
+Oracle / MySQL (AWS RDB) / PostgreSQL
 
 ```
 
