@@ -56,7 +56,7 @@ FileZilla / Git / Apache JMeter / DBeaver / iTerm
 ```
 HTML5 / CSS3 / JSP(JavaServer Pages)
 
-Thymeleaf(Java template engine) / Smarty(PHP Template Engine)
+Thymeleaf(Java Template Engine) / Smarty(PHP Template Engine)
 ```
 
 <br />
