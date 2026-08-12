@@ -87,7 +87,7 @@ Oracle / MySQL (AWS RDB) / PostgreSQL
 `Cloud, DevOps`
 
 ```
-AWS / Nginx / Apache Tomcat / Hyper-V (VM)
+AWS / Cloudflare / Nginx / Apache Tomcat / Hyper-V (VM)
 
 K8s / K3s / Docker / Jenkins
 ```
