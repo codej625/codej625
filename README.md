@@ -6,9 +6,10 @@
 <br />
 
 ```
-Hello 👋, I'm a developer named codej625 🙂
+Hello 👋, I'm codej625, a developer. 🙂
 
-(625 comes from my birthday, June 25th 🎂🎉)
+625 comes from my birthday, June 25th 🎂🎉
+(and no, it's not a political statement!)
 ```
 
 <br />
