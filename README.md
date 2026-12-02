@@ -43,9 +43,9 @@ Front-end
 `Tool`
 
 ```
-VSC / Cursor / IntelliJ / Postman / PuTTY
+Git / Postman / Apache JMeter / DBeaver
 
-FileZilla / Git / Apache JMeter / DBeaver / iTerm
+Cursor / IntelliJ / VS Code
 ```
 
 <br />
@@ -87,9 +87,9 @@ Oracle / MySQL (AWS RDB) / PostgreSQL
 `Cloud, DevOps`
 
 ```
-AWS / Cloudflare / Nginx / Apache Tomcat / Hyper-V (VM)
+AWS / Cloudflare / Nginx / Apache Tomcat
 
-K8s / K3s / Docker / Jenkins
+Hyper-V (VM) / Kubernetes / Docker / Jenkins
 ```
 
 <br />
@@ -98,7 +98,9 @@ K8s / K3s / Docker / Jenkins
 `ETC`
 
 ```
-SEO / Harness Engineering
+
+SEO / GEO / i18n / Harness Engineering
+
 ```
 
 <br />
@@ -111,17 +113,18 @@ SEO / Harness Engineering
 ---
 
 ```
-1. 클라이언트 업무 요청. (클라이언트 -> 개발자)
-3. 업무 요청을 확인하고, (내가) 이해한 내용을 정리한다.
-4. 정리한 내용을 미팅 혹은 메신저, 메일 등으로 전달하고 담당자에게 이해한 내용을 설명한다. (개발자 -> 클라이언트)
-5. 작업 일자를 확인한다. (버퍼 타임을 꼭 넣고, 조정이 필요하면 요청한다.)
-6. 최종적으로 정해진 내용을 메일 혹은 문서로 만들어 담당자에게 다시 한번 전달하고 확인받는다.
+요청을 받으면 바로 작업에 들어가지 않고,
+제가 이해한 내용을 상대방의 기준에 맞춰 다시 설명한 뒤 합의된 범위와 일정을 문서로 확인받는 방식으로 협업합니다.
 
-* 문서는 상대방이 이해할 수 있는 기준에 맞춰 작성한다.
-* 상대방에게 확인받는 것이 중요하다.
-* 되도록 바로 전달한다.
-* 담당자와 협업자 모두 업무 일정을 조절할 수 있다.
+1. 업무 요청을 접수하고 요구사항의 배경과 목적을 확인합니다.
+2. 이해한 내용을 상대방이 보기 쉬운 표현으로 정리해 미팅이나 메신저로 바로 설명합니다.
+3. 버퍼 타임을 반영해 작업 일정을 확인하고, 조정이 필요하면 사전에 협의합니다.
+4. 최종 합의된 범위와 일정을 메일이나 문서로 전달해 쌍방 확인을 마칩니다.
 
-- 이러한 프로세스는 서로의 업무를 명확히 파악하고,
-  기록을 남김으로써 책임감을 갖고 업무에 집중할 수 있게 된다.
+이 과정에서 세 가지 원칙을 지킵니다.
+
+문서는 개발자 기준이 아닌 상대방이 이해할 수 있는 기준으로 작성해 되도록 바로 공유하고,
+담당자와 협업자 모두 일정을 예측하고 조절할 수 있도록 중간 합의와 기록을 남깁니다.
+
+덕분에 돌발 상황이 생겨도 기록을 바탕으로 우선순위를 조율하며, 서로 책임감을 갖고 업무에 집중할 수 있습니다.
 ```
